@@ -1,0 +1,713 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.navigation{
+   
+    height: 70px;
+}
+.nav-wrapper{
+    height: 70px;
+}
+.navigation i{
+    font-size: 1.5rem;
+}
+.list a{
+    text-decoration: none;
+    color: black; 
+}
+.list{
+    list-style-type: none;
+}
+.anchor a{
+    text-decoration: none;
+    background-color: rgb(244, 212, 201);
+    color: rgb(18, 16, 16);
+    border-radius: 25px 5px 25px 5px;
+    padding: 15px;
+}
+.navigation i{
+    color: white;
+}
+.nav{
+    background-image: url(../images/background/banner_section_background.jpg);
+    background-position: center;
+}
+/*header*/
+.hero img{
+    width: 100%;
+}
+.hero{
+    text-align: center;
+}
+.hero a{
+    text-decoration: none;
+    background-color: rgb(248, 232, 204);
+    padding: 16px;
+    border-radius: 35px 0px 35px 0px;
+    color: black;
+}
+.her1 p{
+    letter-spacing: 3.1px;
+    color: white;
+    font-weight: 400;
+    font-family: 'Karla', sans-serif;
+}
+h1{
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.7rem;
+    color: white;
+
+}
+.her1 h6{
+    font-family: 'Karla', sans-serif;
+    color: white;
+    font-weight: 300;
+    font-size: 0.9rem;
+    margin-top: 19px;
+}
+.sec3{
+    text-align: center;
+    padding-top: 100px;
+padding-bottom: 100px;
+}
+.sec3 img{
+    width: 100%;
+}
+h2{
+    letter-spacing: 3.1px;
+    color: rgb(133, 23, 138);
+    font-family: 'Karla', sans-serif;
+    font-size: 1rem;
+
+}
+h3{
+    font-size: 1.3rem;
+line-height: 32px;
+font-family: 'Playfair Display', serif;
+font-weight: 700;
+}
+h4{
+    font-family: 'Karla', sans-serif;
+    font-size: 0.9rem;
+    color: gray;
+    margin-bottom: 30px;
+}
+h5{
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1rem;
+}
+h6{
+    font-family: 'Karla', sans-serif;
+    font-size: 0.8rem;
+    margin-bottom: 30px;
+   
+}
+.sec3 figcaption{
+    padding: 20px;
+}
+.sec3 i{
+    background-color: rgb(243, 200, 145);
+    border-radius: 18px 0px 18px 0px;
+    padding: 10px;
+}
+/*4*/
+.sec-4 img{
+    width: 100%;
+}
+.sec-4{
+    text-align: center;
+  
+}
+.sec-4 a{
+    background-color:rgb(248, 232, 204) ;
+    padding: 10px 20px;
+    border-radius: 35px 0px 35px 0px;
+    text-decoration: none;
+    color: black;
+}
+.sec-4 p{
+    color: rgb(180, 43, 226);
+    font-weight: 600;
+}
+.sec-4{
+    background-image: url(../images/background/aboutus_background.png);
+    
+    background-size: cover;
+
+}
+/*5*/
+
+
+.sec5{
+    text-align: center;
+}
+.get1{
+    margin-bottom: 55px;
+}
+.get1 input{
+    margin-bottom: 10px;
+    padding: 5px;
+    width: 100%;
+}
+
+.get1 textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 40px;
+}
+.get1 a{
+    text-decoration: none;
+    color: white;
+    padding: 17px;
+    background-color: rgb(122, 96, 146);
+    border-radius: 35px 0px 35px 0px;
+
+}
+.get2 img{
+    width: 100%;
+}
+
+.sec5{
+   background-color: #e1ccad;
+    background-size: cover;
+    padding: 20px 10px;
+}
+/**/
+.quote{
+    background-image: url(../images/background/testimonial_background.jpg);
+    background-size: cover;
+    text-align: center;
+    font-family: 'Karla', sans-serif;
+    background-attachment: fixed;
+  
+    
+}
+.quote-wrapper{
+    background-image: url(../images/background/testimonial_left_shape.png);
+    background-repeat: no-repeat;
+    background-size: 20%;
+}
+.quote-wrap figure{
+    background-image: url(../images/background/banner_right_bottom_shape.png);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: 15%;
+}
+.quote i{
+    font-size: 3rem;
+    color: purple;
+}
+.yoga i{
+    background-color: purple;
+    color: white;
+ 
+    margin-right: 16px;
+    margin-left: 16px;
+padding: 10px 12px;
+border-radius: 50%;
+}
+.yoga h6 {
+   
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+  }
+  .yoga{
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+  .y2{
+    width: 64%;
+  }
+  .yoga h5{
+    font-size: 1.2rem;
+  }
+.yi{
+    margin-top: 8px;
+}
+/*news*/
+.news{
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 50px;
+   
+}
+.news1 a{
+    background-color: purple;
+  color: white;
+    border-radius: 16px 0px 16px 0px;
+    padding: 7px 21px;
+    position: relative;
+    top: -102px;
+    left: -51px;
+}
+.news img{
+    width: 100%;
+}
+.ani{
+    margin-top: 43px;
+}
+
+.ani a{
+    background-color: antiquewhite;
+    color: black;
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 30px 0px 30px 0px;
+    text-align: center;
+    font-size: 1.2rem;
+}
+.news1 p {
+    position: relative;
+    top: -95px;
+    left: 33px;
+    font-size: 1.3rem;
+    width: 73%;
+    text-align: left;
+  }
+   
+.subscribe-wrapper{
+    background-image: url(../images/background/subscribe_background.png);
+    background-size: cover;
+}
+.subscribe{
+    position: relative;
+    top: 46px;
+    left: 0;
+}
+.sub1 img{
+    width: 100%;
+}
+.sub1{
+    width: 100%;
+    
+}
+.subscribe a{
+    text-decoration: none;
+    background-color: purple;
+    padding: 10px;
+    border-radius: 35px 0px 35px 0px;
+    color: white;
+
+}
+.anchi{
+    margin-top: 34px;
+}
+.last{
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: rgba(79, 4, 79, 0.668);
+    color: white;
+   
+}
+.f1 li{
+    list-style-type: none;
+}
+.f1 i{
+    margin-right: 10px;
+}
+.f3{
+    text-align: left;
+}
+.price{
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+   
+}
+.price1 img{
+    width: 100%;
+}
+.price1 figcaption{
+    background-color: white;
+    padding-top: 42px;
+    padding-bottom: 42px;
+    
+    
+}
+.price1{
+    width: 30%;
+    margin-bottom: 20px;
+    
+    box-shadow: 1px 1px 50px rgb(0 0 0 / 5%);
+    width: 100%;
+    border-radius: 60px 0 23px 0;
+    box-shadow: -1px 20px 22px -17px;
+}
+.price1 a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border-radius: 16px 0px 16px 0px;
+    background-color:rgb(244, 228, 200);
+   
+}
+/**/
+.yoga{
+    text-align: center;
+}
+.yoga-wrap{
+    text-align: left;
+}
+/**/
+
+@media (min-width:576px){
+    .sec3{
+        background-image: url(../images/background/services_left_shape.png);
+        background-repeat: no-repeat;
+        background-size: 20%;
+    }
+
+   
+    .hero i{
+        font-size: 4rem;
+        color: white;
+
+    }
+    h3 {
+        font-size: 2rem;
+        line-height: 1.2;
+        padding: 14px;
+        width: 83%;
+        margin-left: 62px;
+        margin-bottom: 17px;
+      }
+      /**/
+      .about1{
+        background-image: url(../images/background/banner_left_top_shape.png);
+        background-repeat: no-repeat;
+      }
+      .sec-4 p{
+        width: 69%;
+        margin-left: 79px;
+      }
+      .get1{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        }
+        .get1 input{
+            width: 49%;
+        }
+        .get1 h3{
+            font-size: 2rem;
+            padding: 0px;
+            margin-bottom: 10px;
+            
+        }
+        .get1 h2{
+            text-align: center;
+            margin-left: 168px;
+        }
+        .an{
+            margin-left: 200px;
+        }
+        .price1{
+            width: 48%;
+            margin-bottom: 40px;
+        }
+}
+@media (min-width:768px){
+    .her1{
+        margin-top: 120px;
+        text-align: left;
+    }
+    h1{
+        font-size: 2rem;
+    }
+    .sec-4 h2{
+        margin-left: 80px;
+    }
+    .sec-4 h4{
+        margin-left: 80px;
+        font-size: 1rem;
+
+    }
+    .sec-4 a{
+        margin-left: 80px;
+    }
+    
+    .about{
+        text-align: left;
+        width: 89%;
+    }
+    .about1{
+        width: 100%;
+    }
+    .get1{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        }
+        .get1 h3{
+            margin: 0px;
+            text-align: left;
+        }
+       
+        .an{
+            margin: 0px;
+        }
+        .get1 h2{
+            margin: 0px;
+        }
+        .quote i{
+            font-size: 4rem;
+            
+        }
+        .news1{
+            width: 48%;
+            margin-bottom: 50px;
+        }
+        .news{
+           background-image: url(../images/background/);
+           background-repeat: no-repeat;
+           background-position: right;/**/
+           background-size: 30%;
+            padding-top: 30px;
+        }
+        .subscribe h3 {
+            font-size: 2rem;
+            line-height: 1.2;
+            padding: 0px;
+            width: 100%;
+            padding-left: 0px;
+            margin-left: 0px;
+        }
+        .price1{
+            width: 30%;
+            margin-bottom: 40px;
+        }
+        .yoga-wrap{
+            background-image: url(../images/background/specialties_image.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: 24%;
+          
+        }
+        /**/
+        .subscribe-wrap{
+            background-image: url(../images/background/subscribe_image.png);
+            background-repeat: no-repeat;
+            background-position: right;
+            background-size: 70%;
+        
+        }
+        .f1{
+            width: 30%;
+            text-align: left;
+        }
+        .sub2 {
+            width: 46%;
+            margin-bottom: 0px;
+            padding-bottom: 20px;
+          }
+
+    
+}
+@media (min-width:992px){
+    .list{
+        width: 523px;
+        margin: 0px;
+    }
+    .list a{
+        font-size: 1.2rem;
+        color: white;
+        font-family: 'Karla', sans-serif;
+    }
+    h1{
+        font-size: 2.5rem;
+    }
+    .her1 p{
+        font-size: 1.3rem;
+    }
+    .her1 h6{
+        font-size: 1.1rem;
+    }
+    .her1{
+        width: 56%;
+    }
+    .her2 img{
+        width: 90%;
+    }
+    h3 {
+        font-size: 2.5rem;
+        line-height: 1.2;
+        padding: 21px;
+        width: 81%;
+        margin-left: 90px;
+        margin-bottom: 17px;
+      }
+      h4{
+        font-size: 1.1rem;
+      }
+
+/**/
+     .sec-4 h2{
+        margin-left: 85px;
+     }
+     h3 {
+        font-size: 2.5rem;
+        padding: 13px;
+        width: 81%;
+        margin-left: 65px;
+        margin-bottom: 2px;
+      }
+      .sec-4 a {
+        padding: 18px 42px;
+       
+      }
+      .sec-4 p {
+        margin-bottom: 52px;
+      }
+      .about{
+        margin-top: 70px;
+      }
+      .quote p{
+        font-size: 1.4rem;
+      }
+      .quote i{
+        font-size: 5rem;
+      }
+      .subscribe-wrap{
+        padding: 86px 30px;
+      }
+      .f1 {
+        width: 30%;
+        text-align: left;
+        margin-left: 50px;
+      }
+}
+@media (min-width:1200px){
+    h1{
+        font-size: 3.3rem;
+    }
+    .her1{
+        margin-top: 156px;
+        margin-bottom: 30px;
+    }
+    .her2{
+        width: 75%;
+    }
+    .hero{
+        background-image: url(../images/background/banner_left_top_shape.png);
+        background-repeat: no-repeat;
+    }
+    .hero i{
+        font-size: 4rem;
+        color: white;
+
+    }
+    h3 {
+        font-size: 2.6rem;
+        line-height: 1.2;
+        padding: 21px;
+        width: 72%;
+        margin-left: 174px;
+        margin-bottom: 17px;
+      }
+      h4 {
+        font-size: 1.2rem;
+        width: 70%;
+        margin-left: 202px;
+        margin-bottom: 60px;
+      }
+      /**/
+      h3 {
+        font-size: 2.8rem;
+        padding: 6px;
+        width: 82%;
+        margin-left: 72px;
+        margin-bottom: 12px;
+      }
+      .sec-4 h4 {
+        font-size: 1.2rem;
+      }
+      /**/
+      .quote i{
+        font-size: 7rem;
+      }
+      .q-p p{
+        text-align: center;
+        margin-left: 150px;
+        margin-right: 100px;
+      }
+      .yoga-wrap{
+       padding-top: 20px;
+       padding-bottom: 20px;
+       
+    }
+    .yoga{
+        background-image: url(../images/background/blog_posts_right_shape.png);
+        background-repeat: no-repeat;
+        background-size: 20%;
+        background-position: right;
+        background-attachment: fixed;
+      
+    }
+    .subscribe h3{
+        font-size: 3rem;
+    }
+    .subscribe input{
+        padding: 10px;
+        width: 65%;
+    }
+    .sub2 {
+        width: 54%;
+        padding-bottom: 47px;
+        margin-left: 50px;
+    }
+    .subscribe-wrap{
+        background-image: url(../images/background/subscribe_image.png);
+        background-repeat: no-repeat;
+        background-position: right;
+        padding: 64px 30px;
+    }
+    .sec5{
+        background-image: url(../images/background/christina-moroz-CBHwsbwpTKA-unsplash.jpg);
+        background-repeat: no-repeat;
+        background-position: right;
+        background-size: 50%;
+    }
+    .get1{
+        width: 40%;
+    }
+    .get1 input {
+        margin-bottom: 10px;
+        padding: 15px;
+        width: 49%;
+        border-color: white
+      }
+      .get1 textarea{
+        border-color: white
+      }
+      .get1 h3{
+        font-size: 3rem;
+        margin-bottom: 50px;
+        width: 100%;
+      }
+      .get-wrap{
+        padding-top: 91px;
+      }
+      .news1 a{
+        background-color: purple;
+      color: white;
+        border-radius: 16px 0px 16px 0px;
+        padding: 7px 21px;
+        position: relative;
+    top: -117px;
+    left: -190px;
+    }
+    .last h5{
+        font-size: 1.5rem;
+margin-bottom: 30px;
+    }
+    .last {
+        line-height: 2;
+        font-weight: 600;
+    }
+
+    }
+
